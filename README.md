@@ -1,6 +1,6 @@
 # Optimization-Theory-On-Manifolds
 
-
+## on julia
 using Manopt, Manifolds, Random, LinearAlgebra, ManifoldDiff  
 using ManifoldDiff: grad_distance, prox_distance  
 Random.seed!(42);  
